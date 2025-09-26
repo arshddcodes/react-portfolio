@@ -1,0 +1,29 @@
+@import "../../styles/variable.scss";
+.navBar-cont{
+    width: fit-content;
+    border-radius: 30px;
+    background-color:black;
+    color: white;
+}
+
+
+.nav-link{
+    text-decoration: none;
+    color: $fontcolor;
+
+    &.active{
+        color: yellow !important ;
+    }
+
+}
+
+.nav-button{
+    border-radius:30px;
+}
+
+@media (max-width:571px){
+    .navBar-cont{
+        width:100%;
+        
+    }
+}
